@@ -27,6 +27,8 @@ I'm always eager to collaborate, share ideas, and connect with fellow enthusiast
 - Instagram: instagram.com/japleenkaurofficial 
 - Medium : https://medium.com/@japleen.kaur11
 - YourQuote : https://www.yourquote.in/japleen-kaur-dvhho/quotes
+- X: https://x.com/japleen_phoenix
+- Website: https://jivgati.jivgatiofficial.workers.dev
 
 ## Acknowledgments
 
